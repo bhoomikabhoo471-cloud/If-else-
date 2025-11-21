@@ -1,0 +1,28 @@
+#1 Positive or Negative
+num = int(input("Enter a number: "))
+if num > 0:
+    print("Positive")
+else:
+    print("Negative")
+
+#2 Even or Odd
+n = int(input("Enter a number: "))
+if n % 2 == 0:
+    print("Even number")
+else:
+    print("Odd number")
+
+#3 Eligible to vote or not
+age = int(input("Enter age: "))
+if age >= 18:
+    print("Eligible to vote")
+else:
+    print("Not eligible to vote")
+
+#4 Largest of two numbers
+a = int(input("Enter value for A: "))
+b = int(input("Enter value for B: "))
+if a > b:
+    print("A is larger")
+else:
+    print("B is larger")
